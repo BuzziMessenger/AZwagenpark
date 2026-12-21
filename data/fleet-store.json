@@ -1,0 +1,4367 @@
+{
+  "vehicles": [
+    {
+      "id": "V001SR",
+      "kenteken": "V-001-SR",
+      "merk": "Mercedes-Benz",
+      "handelsbenaming": "SPRINTER",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2018-12-14",
+      "massaRijklaar": 2414,
+      "laadvermogen": 1186,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:28:35.335Z",
+      "apkVervaldatum": "2027-12-24",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "Silviu",
+      "afdeling": "Oostergast 448",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:28:35.335Z"
+    },
+    {
+      "id": "V039HH",
+      "kenteken": "V-039-HH",
+      "merk": "Fiat",
+      "handelsbenaming": "FIAT DUCATO",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2015-06-12",
+      "massaRijklaar": 2050,
+      "laadvermogen": 1550,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:38.497Z",
+      "apkVervaldatum": "2027-06-18",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "",
+      "afdeling": "",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:38.497Z"
+    },
+    {
+      "id": "V118ST",
+      "kenteken": "V-118-ST",
+      "merk": "Mercedes-Benz",
+      "handelsbenaming": "SPRINTER",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2018-12-14",
+      "massaRijklaar": 2414,
+      "laadvermogen": 1186,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:38.499Z",
+      "apkVervaldatum": "2027-12-16",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "Abel",
+      "afdeling": "Aduard 445",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:38.499Z"
+    },
+    {
+      "id": "V143BV",
+      "kenteken": "V-143-BV",
+      "merk": "Fiat",
+      "handelsbenaming": "FIAT DUCATO",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2014-09-17",
+      "massaRijklaar": 2050,
+      "laadvermogen": 1550,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:38.501Z",
+      "apkVervaldatum": "2027-07-09",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "",
+      "afdeling": "",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:38.501Z"
+    },
+    {
+      "id": "V147ST",
+      "kenteken": "V-147-ST",
+      "merk": "Mercedes-Benz",
+      "handelsbenaming": "SPRINTER",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2018-12-18",
+      "massaRijklaar": 2414,
+      "laadvermogen": 1186,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:38.504Z",
+      "apkVervaldatum": "2027-10-26",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "Michail",
+      "afdeling": "Vinkhuizen Zuid 451",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:38.504Z"
+    },
+    {
+      "id": "V162HP",
+      "kenteken": "V-162-HP",
+      "merk": "Fiat",
+      "handelsbenaming": "FIAT DUCATO",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2015-09-22",
+      "massaRijklaar": 2108,
+      "laadvermogen": 1492,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:38.507Z",
+      "apkVervaldatum": "2027-09-22",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "",
+      "afdeling": "",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:38.507Z"
+    },
+    {
+      "id": "V195JH",
+      "kenteken": "V-195-JH",
+      "merk": "Fiat",
+      "handelsbenaming": "FIAT DUCATO",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2014-08-18",
+      "massaRijklaar": 2165,
+      "laadvermogen": 1435,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:39.701Z",
+      "apkVervaldatum": "2027-05-08",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "",
+      "afdeling": "",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:39.701Z"
+    },
+    {
+      "id": "V255SV",
+      "kenteken": "V-255-SV",
+      "merk": "Mercedes-Benz",
+      "handelsbenaming": "SPRINTER",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2019-02-19",
+      "massaRijklaar": 2414,
+      "laadvermogen": 1186,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:39.702Z",
+      "apkVervaldatum": "2027-03-16",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "Mihai",
+      "afdeling": "Niekerk 446",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:39.702Z"
+    },
+    {
+      "id": "V273HJ",
+      "kenteken": "V-273-HJ",
+      "merk": "Fiat",
+      "handelsbenaming": "FIAT DUCATO",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2017-01-09",
+      "massaRijklaar": 2050,
+      "laadvermogen": 1550,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:39.702Z",
+      "apkVervaldatum": "2028-01-22",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "",
+      "afdeling": "",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:39.702Z"
+    },
+    {
+      "id": "V32FXH",
+      "kenteken": "V-32-FXH",
+      "merk": "Ford",
+      "handelsbenaming": "TRANSIT",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Elektriciteit",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2024-07-24",
+      "massaRijklaar": 2803,
+      "laadvermogen": 797,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:39.702Z",
+      "apkVervaldatum": "2028-07-24",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "Jeroen",
+      "afdeling": "Oldehove 444",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:39.702Z"
+    },
+    {
+      "id": "V362LF",
+      "kenteken": "V-362-LF",
+      "merk": "Fiat",
+      "handelsbenaming": "FIAT DUCATO",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2015-06-01",
+      "massaRijklaar": 2075,
+      "laadvermogen": 1525,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:39.703Z",
+      "apkVervaldatum": "2027-02-27",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "",
+      "afdeling": "",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:39.703Z"
+    },
+    {
+      "id": "V403TR",
+      "kenteken": "V-403-TR",
+      "merk": "Mercedes-Benz",
+      "handelsbenaming": "SPRINTER",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2018-12-14",
+      "massaRijklaar": 2490,
+      "laadvermogen": 1110,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:39.703Z",
+      "apkVervaldatum": "2027-12-14",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "",
+      "afdeling": "",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:39.703Z"
+    },
+    {
+      "id": "V448L",
+      "kenteken": "V-448-L",
+      "merk": "Fiat",
+      "handelsbenaming": "",
+      "inrichting": "",
+      "brandstof": "",
+      "kleur": "",
+      "bouwjaar": "",
+      "massaRijklaar": null,
+      "laadvermogen": null,
+      "rdwStatus": "niet_gevonden",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:39.842Z",
+      "apkVervaldatum": null,
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "",
+      "afdeling": "",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:39.842Z",
+      "rdwFoutmelding": "Kenteken niet gevonden in RDW-register"
+    },
+    {
+      "id": "V465NR",
+      "kenteken": "V-465-NR",
+      "merk": "Fiat",
+      "handelsbenaming": "FIAT DUCATO",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2014-11-21",
+      "massaRijklaar": 2135,
+      "laadvermogen": 1465,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:39.892Z",
+      "apkVervaldatum": "2027-11-01",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "",
+      "afdeling": "",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:39.892Z"
+    },
+    {
+      "id": "V47NJS",
+      "kenteken": "V-47-NJS",
+      "merk": "Renault",
+      "handelsbenaming": "E-TECH MASTER",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Elektriciteit",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2025-10-31",
+      "massaRijklaar": 2459,
+      "laadvermogen": 1141,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:39.892Z",
+      "apkVervaldatum": "2029-10-31",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "Yehven",
+      "afdeling": "Reitdiep 452",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:39.892Z"
+    },
+    {
+      "id": "V50NHH",
+      "kenteken": "V-50-NHH",
+      "merk": "Opel",
+      "handelsbenaming": "MOVANO",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Elektriciteit",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2025-10-17",
+      "massaRijklaar": 2910,
+      "laadvermogen": 690,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:39.893Z",
+      "apkVervaldatum": "2029-10-17",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "Michael / Joris",
+      "afdeling": "Oostergast 448",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:39.893Z"
+    },
+    {
+      "id": "V741GV",
+      "kenteken": "V-741-GV",
+      "merk": "Fiat",
+      "handelsbenaming": "FIAT DUCATO",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2017-05-16",
+      "massaRijklaar": 2090,
+      "laadvermogen": 1510,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:39.893Z",
+      "apkVervaldatum": "2027-05-30",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "Dmytro",
+      "afdeling": "Stadspark 450 / Support",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:39.893Z"
+    },
+    {
+      "id": "V75DRT",
+      "kenteken": "V-75-DRT",
+      "merk": "Ford",
+      "handelsbenaming": "TRANSIT CONNECT",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2017-06-13",
+      "massaRijklaar": 1525,
+      "laadvermogen": 970,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:39.893Z",
+      "apkVervaldatum": "2027-03-18",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "",
+      "afdeling": "",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:39.893Z"
+    },
+    {
+      "id": "V794HS",
+      "kenteken": "V-794-HS",
+      "merk": "Fiat",
+      "handelsbenaming": "FIAT DUCATO",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2017-08-21",
+      "massaRijklaar": 2095,
+      "laadvermogen": 1505,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:40.026Z",
+      "apkVervaldatum": "2027-08-31",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "Marius",
+      "afdeling": "Postnl 538",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:40.026Z"
+    },
+    {
+      "id": "V807ST",
+      "kenteken": "V-807-ST",
+      "merk": "Mercedes-Benz",
+      "handelsbenaming": "SPRINTER",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2018-12-14",
+      "massaRijklaar": 2414,
+      "laadvermogen": 1186,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:40.027Z",
+      "apkVervaldatum": "2027-07-08",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "Iulian",
+      "afdeling": "Burum 442",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:40.027Z"
+    },
+    {
+      "id": "V815KT",
+      "kenteken": "V-815-KT",
+      "merk": "Fiat",
+      "handelsbenaming": "FIAT DUCATO",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2015-06-19",
+      "massaRijklaar": 2108,
+      "laadvermogen": 1492,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:40.027Z",
+      "apkVervaldatum": "2027-12-31",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "",
+      "afdeling": "",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:40.027Z"
+    },
+    {
+      "id": "V822LP",
+      "kenteken": "V-822-LP",
+      "merk": "Fiat",
+      "handelsbenaming": "FIAT DUCATO",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2018-02-19",
+      "massaRijklaar": 2050,
+      "laadvermogen": 1350,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:40.028Z",
+      "apkVervaldatum": "2027-02-19",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "Ivan",
+      "afdeling": "Zeeheldenbuurt 443",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:40.028Z"
+    },
+    {
+      "id": "V843JV",
+      "kenteken": "V-843-JV",
+      "merk": "Fiat",
+      "handelsbenaming": "FIAT DUCATO",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2017-11-24",
+      "massaRijklaar": 2135,
+      "laadvermogen": 1465,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:40.028Z",
+      "apkVervaldatum": "2027-12-27",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "Chip",
+      "afdeling": "Gravenburg 440",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:40.028Z"
+    },
+    {
+      "id": "V915ZN",
+      "kenteken": "V-915-ZN",
+      "merk": "Fiat",
+      "handelsbenaming": "FIAT DUCATO",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2019-05-08",
+      "massaRijklaar": 2135,
+      "laadvermogen": 1465,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:40.028Z",
+      "apkVervaldatum": "2027-02-10",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "Mohamed",
+      "afdeling": "Grijpsker 441",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:40.028Z"
+    },
+    {
+      "id": "V984SP",
+      "kenteken": "V-984-SP",
+      "merk": "Mercedes-Benz",
+      "handelsbenaming": "SPRINTER",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2018-12-14",
+      "massaRijklaar": 2414,
+      "laadvermogen": 1186,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:40.119Z",
+      "apkVervaldatum": "2027-12-14",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "Misharo",
+      "afdeling": "Hoogkerk 449",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:40.119Z"
+    },
+    {
+      "id": "VDH11X",
+      "kenteken": "VDH-11-X",
+      "merk": "Fiat",
+      "handelsbenaming": "FIAT DUCATO",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2016-04-11",
+      "massaRijklaar": 2135,
+      "laadvermogen": 1465,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:40.120Z",
+      "apkVervaldatum": "2027-12-10",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "",
+      "afdeling": "",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:40.120Z"
+    },
+    {
+      "id": "VDJ46S",
+      "kenteken": "VDJ-46-S",
+      "merk": "Fiat",
+      "handelsbenaming": "DUCATO",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2015-07-22",
+      "massaRijklaar": 2655,
+      "laadvermogen": 945,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:40.120Z",
+      "apkVervaldatum": "2027-11-08",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "",
+      "afdeling": "",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:40.120Z"
+    },
+    {
+      "id": "VGN07X",
+      "kenteken": "VGN-07-X",
+      "merk": "Fiat",
+      "handelsbenaming": "FIAT DUCATO",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2015-01-30",
+      "massaRijklaar": 2000,
+      "laadvermogen": 1600,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:40.120Z",
+      "apkVervaldatum": "2027-02-19",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "",
+      "afdeling": "",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:40.120Z"
+    },
+    {
+      "id": "VHG16X",
+      "kenteken": "VHG-16-X",
+      "merk": "Mercedes-Benz",
+      "handelsbenaming": "SPRINTER",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2021-03-31",
+      "massaRijklaar": 2600,
+      "laadvermogen": 1000,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:40.121Z",
+      "apkVervaldatum": "2027-10-20",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "",
+      "afdeling": "",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:40.121Z"
+    },
+    {
+      "id": "VJT92D",
+      "kenteken": "VJT-92-D",
+      "merk": "Fiat",
+      "handelsbenaming": "FIAT DUCATO",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2016-04-29",
+      "massaRijklaar": 2050,
+      "laadvermogen": 1550,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:40.122Z",
+      "apkVervaldatum": "2027-05-07",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "",
+      "afdeling": "",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:40.122Z"
+    },
+    {
+      "id": "VP067X",
+      "kenteken": "VP-067-X",
+      "merk": "Mercedes-Benz",
+      "handelsbenaming": "SPRINTER",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2015-08-03",
+      "massaRijklaar": 2271,
+      "laadvermogen": 1329,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:40.299Z",
+      "apkVervaldatum": "2027-08-26",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "",
+      "afdeling": "",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:40.299Z"
+    },
+    {
+      "id": "VPF53S",
+      "kenteken": "VPF-53-S",
+      "merk": "Ford",
+      "handelsbenaming": "TRANSIT",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2022-03-03",
+      "massaRijklaar": 2522,
+      "laadvermogen": 1078,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:40.299Z",
+      "apkVervaldatum": "2027-11-05",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "",
+      "afdeling": "",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:40.299Z"
+    },
+    {
+      "id": "VPF54S",
+      "kenteken": "VPF-54-S",
+      "merk": "Ford",
+      "handelsbenaming": "TRANSIT",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2022-03-03",
+      "massaRijklaar": 2522,
+      "laadvermogen": 1078,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:40.299Z",
+      "apkVervaldatum": "2027-03-03",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "",
+      "afdeling": "",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:40.299Z"
+    },
+    {
+      "id": "VPF55S",
+      "kenteken": "VPF-55-S",
+      "merk": "Ford",
+      "handelsbenaming": "TRANSIT",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2022-03-03",
+      "massaRijklaar": 2522,
+      "laadvermogen": 1078,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:40.300Z",
+      "apkVervaldatum": "2026-12-17",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "",
+      "afdeling": "",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:40.300Z"
+    },
+    {
+      "id": "VPF83X",
+      "kenteken": "VPF-83-X",
+      "merk": "Ford",
+      "handelsbenaming": "TRANSIT",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2022-03-07",
+      "massaRijklaar": 2522,
+      "laadvermogen": 1078,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:40.300Z",
+      "apkVervaldatum": "2027-07-16",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "Gabriel",
+      "afdeling": "Zuidhorn 447",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:40.300Z"
+    },
+    {
+      "id": "VR598D",
+      "kenteken": "VR-598-D",
+      "merk": "Fiat",
+      "handelsbenaming": "FIAT DUCATO",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2015-08-14",
+      "massaRijklaar": 2050,
+      "laadvermogen": 1350,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:40.300Z",
+      "apkVervaldatum": "2027-08-22",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "",
+      "afdeling": "",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:40.300Z"
+    },
+    {
+      "id": "VS415J",
+      "kenteken": "VS-415-J",
+      "merk": "Fiat",
+      "handelsbenaming": "FIAT DUCATO",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2015-11-26",
+      "massaRijklaar": 2050,
+      "laadvermogen": 1350,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:40.412Z",
+      "apkVervaldatum": "2026-11-26",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "",
+      "afdeling": "",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:40.412Z"
+    },
+    {
+      "id": "VSJ88F",
+      "kenteken": "VSJ-88-F",
+      "merk": "Ford",
+      "handelsbenaming": "TRANSIT",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2022-10-26",
+      "massaRijklaar": 2431,
+      "laadvermogen": 1169,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:40.413Z",
+      "apkVervaldatum": "2027-07-14",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "Ziia",
+      "afdeling": "Stadspark 450",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:40.413Z"
+    },
+    {
+      "id": "VV139T",
+      "kenteken": "VV-139-T",
+      "merk": "Fiat",
+      "handelsbenaming": "FIAT DUCATO",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2014-08-28",
+      "massaRijklaar": 2106,
+      "laadvermogen": 1494,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:40.414Z",
+      "apkVervaldatum": "2027-08-28",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "",
+      "afdeling": "",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:40.414Z"
+    },
+    {
+      "id": "VV161T",
+      "kenteken": "VV-161-T",
+      "merk": "Fiat",
+      "handelsbenaming": "FIAT DUCATO",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2014-08-28",
+      "massaRijklaar": 2050,
+      "laadvermogen": 1550,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:40.414Z",
+      "apkVervaldatum": "2027-08-28",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "",
+      "afdeling": "",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:40.414Z"
+    },
+    {
+      "id": "VZ872D",
+      "kenteken": "VZ-872-D",
+      "merk": "Fiat",
+      "handelsbenaming": "FIAT DUCATO",
+      "inrichting": "Gesloten Opbouw",
+      "brandstof": "Diesel",
+      "kleur": "N.v.t.",
+      "bouwjaar": "2014-08-28",
+      "massaRijklaar": 2078,
+      "laadvermogen": 1522,
+      "rdwStatus": "gesynchroniseerd",
+      "rdwLaatstBijgewerkt": "2026-12-20T23:27:40.415Z",
+      "apkVervaldatum": "2027-11-02",
+      "apkHandmatig": false,
+      "apkOpmerking": "",
+      "kilometerstand": null,
+      "kilometerstandDatum": null,
+      "chauffeur": "",
+      "afdeling": "",
+      "eigendomType": "",
+      "kleineBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "groteBeurt": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeDatum": null,
+        "volgendeKm": null,
+        "opmerking": ""
+      },
+      "distributieriem": {
+        "laatsteDatum": null,
+        "laatsteKm": null,
+        "volgendeKm": null,
+        "volgendeDatum": null,
+        "opmerking": ""
+      },
+      "banden": {
+        "type": "",
+        "maat": "",
+        "profielVoorMm": null,
+        "profielAchterMm": null,
+        "laatstGewisseld": null
+      },
+      "opmerkingen": "",
+      "checklist": {
+        "wasBuitenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "wasBinnenkant": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierAangemaakt": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "kmFormulierInBus": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "olieGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "koelvloeistofGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ruitensproeierBijgevuld": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "bandenspanningGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "verlichtingGecontroleerd": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "ehboDoosAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "gevarendriehoekAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "brandblusserAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        },
+        "veiligheidshesjeAanwezig": {
+          "checked": false,
+          "updatedAt": null
+        }
+      },
+      "updatedAt": "2026-12-20T23:27:40.415Z"
+    }
+  ],
+  "maintenanceLogs": [],
+  "damageReports": [],
+  "settings": {
+    "bedrijfsnaam": "",
+    "kvkNummer": "",
+    "btwNummer": "",
+    "adres": "",
+    "apkWaarschuwingDagenKritiek": 14,
+    "apkWaarschuwingDagenWaarschuwing": 30,
+    "apkWaarschuwingDagenInfo": 60,
+    "beurtIntervalKmKlein": 15000,
+    "beurtIntervalKmGroot": 30000,
+    "beurtIntervalMaandenKlein": 12,
+    "beurtIntervalMaandenGroot": 24
+  },
+  "lastModified": "2026-12-20T23:28:35.590Z"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Wagenpark Beheer",
+  "description": "Realtime onderhoudsbeheer voor 41 bedrijfsbussen met live RDW APK-data, grote en kleine beurten, was- en kilometerformulierchecklists, en Belastingdienst-exports naar PDF en Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
